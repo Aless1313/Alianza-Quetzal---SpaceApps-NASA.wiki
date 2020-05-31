@@ -5,6 +5,7 @@ Repositorio para el equipo Alianza Quetzal de SpacesApps Covid-19 Challenge
 
 * Página web de prueba: https://alianzaquetzal.co/index.html
 * Repositorio: https://github.com/Aless1313/Alianza-Quetzal---SpaceApps-NASA
+* Gist Python: https://gist.github.com/Aless1313/412add0263953947ebc446fe9d3f6996.js 
 
 Análisis de fotografías con luz ultravioleta para detectar patrones de bacterias y proceder a su desinfección antes de 
 entregar los alimentos al usuario.
