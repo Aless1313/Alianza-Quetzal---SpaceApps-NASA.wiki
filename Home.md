@@ -1,4 +1,4 @@
-Welcome to the Alianza-Quetzal---SpaceApps-NASA wiki!
+**Welcome to the Alianza-Quetzal---SpaceApps-NASA wiki!**
 # Alianza-Quetzal---SpaceApps-NASA
 Repositorio para el equipo Alianza Quetzal de SpacesApps Covid-19 Challenge 
 
@@ -15,7 +15,19 @@ Se utilizo Python para el análisis de imágenes junto con cv2, y Flask para pro
 ![](https://alianzaquetzal.co/static/conteo.png)
 
 
-*Foto de demostración de mano con bacterias capturada con el análisis de Python
+***Foto de demostración de mano con bacterias capturada con el análisis de Python**
 
 
 ![](https://github.com/Aless1313/Alianza-Quetzal---SpaceApps-NASA/blob/master/static/1.jpeg?raw=true)
+
+
+**Entorno**
+El proyecto está escrito usando el siguiente entorno:
+Hardware: Portátil Dell 5565 (2.8 Ghz AMD A9, 8GB DDR3).
+Sistema Operativo: Windows 10
+Git 1.7.5.1.
+Navegador: Chrome
+Python 2.7
+
+
+
