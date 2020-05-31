@@ -22,12 +22,12 @@ Se utilizo Python para el análisis de imágenes junto con cv2, y Flask para pro
 
 
 **Entorno**
-El proyecto está escrito usando el siguiente entorno:
-Hardware: Portátil Dell 5565 (2.8 Ghz AMD A9, 8GB DDR3).
-Sistema Operativo: Windows 10
-Git 1.7.5.1.
-Navegador: Chrome
-Python 2.7
+* El proyecto está escrito usando el siguiente entorno:
+* Hardware: Portátil Dell 5565 (2.8 Ghz AMD A9, 8GB DDR3).
+* Sistema Operativo: Windows 10
+* Git 1.7.5.1.
+* Navegador: Chrome
+* Python 2.7
 
 
 
