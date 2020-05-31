@@ -16,4 +16,4 @@ Se utilizo Python para el análisis de imágenes junto con cv2, y Flask para pro
 
 
 
-
+![](https://github.com/Aless1313/Alianza-Quetzal---SpaceApps-NASA/blob/master/static/1.jpeg?raw=true)
