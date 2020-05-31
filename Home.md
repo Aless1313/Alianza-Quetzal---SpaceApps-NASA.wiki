@@ -1,11 +1,16 @@
-**Welcome to the Alianza-Quetzal---SpaceApps-NASA wiki!**
-# Alianza-Quetzal---SpaceApps-NASA
+# **Welcome to the Alianza-Quetzal---SpaceApps-NASA wiki!**
+# # Alianza-Quetzal---SpaceApps-NASA
 Repositorio para el equipo Alianza Quetzal de SpacesApps Covid-19 Challenge 
 
 
+***
+
 * Página web de prueba: https://alianzaquetzal.co/index.html
 * Repositorio: https://github.com/Aless1313/Alianza-Quetzal---SpaceApps-NASA
-* Gist Python: https://gist.github.com/Aless1313/412add0263953947ebc446fe9d3f6996.js 
+* Gist Python: https://gist.github.com/Aless1313/412add0263953947ebc446fe9d3f6996
+
+
+***
 
 Análisis de fotografías con luz ultravioleta para detectar patrones de bacterias y proceder a su desinfección antes de 
 entregar los alimentos al usuario.
@@ -22,6 +27,8 @@ Se utilizo Python para el análisis de imágenes junto con cv2, y Flask para pro
 
 ![](https://github.com/Aless1313/Alianza-Quetzal---SpaceApps-NASA/blob/master/static/1.jpeg?raw=true)
 
+
+***
 
 **Entorno**
 * El proyecto está escrito usando el siguiente entorno:
